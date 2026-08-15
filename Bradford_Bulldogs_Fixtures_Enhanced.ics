@@ -1,0 +1,193 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bradford Bulldogs Fixtures Enhanced//EN
+BEGIN:VEVENT
+UID:fixture-0@bradfordbulldogs
+DTSTART:20260906T173000
+DTEND:20260906T203000
+SUMMARY:Bradford Bulldogs vs Kingston Sharks (League/Cup)
+DESCRIPTION:Date: Sun 06 Sep 26\nFace Off: 17:30:00\nHome: Bradford Bulldogs\nAway: Kingston Sharks\nCompetition: League/Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fixture-1@bradfordbulldogs
+DTSTART:20260912T183000
+DTEND:20260912T213000
+SUMMARY:Bradford Bulldogs @ Coventry Blaze (League)
+DESCRIPTION:Date: Sat 12 Sep 26\nFace Off: 18:30:00\nHome: Coventry Blaze \nAway: Bradford Bulldogs\nCompetition: League
+END:VEVENT
+BEGIN:VEVENT
+UID:fixture-2@bradfordbulldogs
+DTSTART:20260920T173000
+DTEND:20260920T203000
+SUMMARY:Bradford Bulldogs vs Sutton Sting (League)
+DESCRIPTION:Date: Sun 20 Sep 26\nFace Off: 17:30:00\nHome: Bradford Bulldogs\nAway: Sutton Sting\nCompetition: League
+END:VEVENT
+BEGIN:VEVENT
+UID:fixture-3@bradfordbulldogs
+DTSTART:20260927T173000
+DTEND:20260927T203000
+SUMMARY:Bradford Bulldogs vs Sheffield Scimitars 2 (League/Cup)
+DESCRIPTION:Date: Sun 27 Sep 26\nFace Off: 17:30:00\nHome: Bradford Bulldogs\nAway: Sheffield Scimitars 2\nCompetition: League/Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fixture-4@bradfordbulldogs
+DTSTART:20261011T173000
+DTEND:20261011T203000
+SUMMARY:Bradford Bulldogs vs Widnes Wild 2 (League/Cup)
+DESCRIPTION:Date: Sun 11 Oct 26\nFace Off: 17:30:00\nHome: Bradford Bulldogs\nAway: Widnes Wild 2\nCompetition: League/Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fixture-5@bradfordbulldogs
+DTSTART:20261017T193000
+DTEND:20261017T223000
+SUMMARY:Bradford Bulldogs @ Widnes Wild 2 (League/Cup)
+DESCRIPTION:Date: Sat 17 Oct 26\nFace Off: 19:30:00\nHome: Widnes Wild 2\nAway: Bradford Bulldogs\nCompetition: League/Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fixture-6@bradfordbulldogs
+DTSTART:20261025T173000
+DTEND:20261025T203000
+SUMMARY:Bradford Bulldogs vs Kingston Sharks (Cup)
+DESCRIPTION:Date: Sun 25 Oct 26\nFace Off: 17:30:00\nHome: Bradford Bulldogs\nAway: Kingston Sharks\nCompetition: Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fixture-7@bradfordbulldogs
+DTSTART:20261101T181500
+DTEND:20261101T211500
+SUMMARY:Bradford Bulldogs @ Altrincham Aces (League/Cup)
+DESCRIPTION:Date: Sun 01 Nov 26\nFace Off: 18:15:00\nHome: Altrincham Aces\nAway: Bradford Bulldogs\nCompetition: League/Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fixture-8@bradfordbulldogs
+DTSTART:20261107T120000
+DTEND:20261107T150000
+SUMMARY:Bradford Bulldogs @ Kingston Sharks (League/Cup)
+DESCRIPTION:Date: Sat 07 Nov 26\nFace Off: 12:00:00\nHome: Kingston Sharks\nAway: Bradford Bulldogs\nCompetition: League/Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fixture-9@bradfordbulldogs
+DTSTART:20261115T181500
+DTEND:20261115T211500
+SUMMARY:Bradford Bulldogs @ Altrincham Aces (Cup)
+DESCRIPTION:Date: Sun 15 Nov 26\nFace Off: 18:15:00\nHome: Altrincham Aces\nAway: Bradford Bulldogs\nCompetition: Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fixture-10@bradfordbulldogs
+DTSTART:20261122T173000
+DTEND:20261122T203000
+SUMMARY:Bradford Bulldogs vs Sheffield Scimitars 2 (Cup)
+DESCRIPTION:Date: Sun 22 Nov 26\nFace Off: 17:30:00\nHome: Bradford Bulldogs\nAway: Sheffield Scimitars 2\nCompetition: Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fixture-11@bradfordbulldogs
+DTSTART:20261129T173000
+DTEND:20261129T203000
+SUMMARY:Bradford Bulldogs vs Altrincham Aces (League/Cup)
+DESCRIPTION:Date: Sun 29 Nov 26\nFace Off: 17:30:00\nHome: Bradford Bulldogs\nAway: Altrincham Aces\nCompetition: League/Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fixture-12@bradfordbulldogs
+DTSTART:20261212T163500
+DTEND:20261212T193500
+SUMMARY:Bradford Bulldogs @ Sheffield Scimitars 2 (League/Cup)
+DESCRIPTION:Date: Sat 12 Dec 26\nFace Off: 16:35:00\nHome: Sheffield Scimitars 2\nAway: Bradford Bulldogs\nCompetition: League/Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fixture-13@bradfordbulldogs
+DTSTART:20261213T180000
+DTEND:20261213T210000
+SUMMARY:Bradford Bulldogs @ Widnes Wild 2 (Cup)
+DESCRIPTION:Date: Sun 13 Dec 26\nFace Off: 18:00:00\nHome: Widnes Wild 2\nAway: Bradford Bulldogs\nCompetition: Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fixture-14@bradfordbulldogs
+DTSTART:20261219T173000
+DTEND:20261219T203000
+SUMMARY:Bradford Bulldogs @ Billingham Buccaneers (Challenge Cup)
+DESCRIPTION:Date: Sat 19 Dec 26\nFace Off: 17:30:00\nHome: Billingham Buccaneers\nAway: Bradford Bulldogs\nCompetition: Challenge Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fixture-15@bradfordbulldogs
+DTSTART:20261220T173000
+DTEND:20261220T203000
+SUMMARY:Bradford Bulldogs vs Altrincham Aces (Challenge Cup)
+DESCRIPTION:Date: Sun 20 Dec 26\nFace Off: 17:30:00\nHome: Bradford Bulldogs\nAway: Altrincham Aces\nCompetition: Challenge Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fixture-16@bradfordbulldogs
+DTSTART:20270103T173000
+DTEND:20270103T203000
+SUMMARY:Bradford Bulldogs vs Billingham Buccaneers (Challenge Cup)
+DESCRIPTION:Date: Sun 03 Jan 27\nFace Off: 17:30:00\nHome: Bradford Bulldogs\nAway: Billingham Buccaneers\nCompetition: Challenge Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fixture-17@bradfordbulldogs
+DTSTART:20270117T173000
+DTEND:20270117T203000
+SUMMARY:Bradford Bulldogs vs Coventry  Blaze (Challenge Cup)
+DESCRIPTION:Date: Sun 17 Jan 27\nFace Off: 17:30:00\nHome: Bradford Bulldogs\nAway: Coventry  Blaze\nCompetition: Challenge Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fixture-18@bradfordbulldogs
+DTSTART:20270130T171500
+DTEND:20270130T201500
+SUMMARY:Bradford Bulldogs @ Deeside Dragons 2 (League)
+DESCRIPTION:Date: Sat 30 Jan 27\nFace Off: 17:15:00\nHome: Deeside Dragons 2\nAway: Bradford Bulldogs\nCompetition: League
+END:VEVENT
+BEGIN:VEVENT
+UID:fixture-19@bradfordbulldogs
+DTSTART:20270131T173000
+DTEND:20270131T203000
+SUMMARY:Bradford Bulldogs @ Billingham Buccaneers (League)
+DESCRIPTION:Date: Sun 31 Jan 27\nFace Off: 17:30:00\nHome: Billingham Buccaneers\nAway: Bradford Bulldogs\nCompetition: League
+END:VEVENT
+BEGIN:VEVENT
+UID:fixture-20@bradfordbulldogs
+DTSTART:20270206T130000
+DTEND:20270206T160000
+SUMMARY:Bradford Bulldogs @ Nottingham Lions 2 (League)
+DESCRIPTION:Date: Sat 06 Feb 27\nFace Off: 13:00:00\nHome: Nottingham Lions 2\nAway: Bradford Bulldogs\nCompetition: League
+END:VEVENT
+BEGIN:VEVENT
+UID:fixture-21@bradfordbulldogs
+DTSTART:20270207T173000
+DTEND:20270207T203000
+SUMMARY:Bradford Bulldogs @ Billingham Buccaneers (League)
+DESCRIPTION:Date: Sun 7 Feb 27\nFace Off: 17:30:00\nHome: Billingham Buccaneers\nAway: Bradford Bulldogs\nCompetition: League
+END:VEVENT
+BEGIN:VEVENT
+UID:fixture-22@bradfordbulldogs
+DTSTART:20270214T173000
+DTEND:20270214T203000
+SUMMARY:Bradford Bulldogs vs Nottingham Lions 2 (League)
+DESCRIPTION:Date: Sun 14 Feb 27\nFace Off: 17:30:00\nHome: Bradford Bulldogs\nAway: Nottingham Lions 2\nCompetition: League
+END:VEVENT
+BEGIN:VEVENT
+UID:fixture-23@bradfordbulldogs
+DTSTART:20270227T163500
+DTEND:20270227T193500
+SUMMARY:Bradford Bulldogs @ Sutton Sting (League)
+DESCRIPTION:Date: Sat 27 Feb 27\nFace Off: 16:35:00\nHome: Sutton Sting\nAway: Bradford Bulldogs\nCompetition: League
+END:VEVENT
+BEGIN:VEVENT
+UID:fixture-24@bradfordbulldogs
+DTSTART:20270307T173000
+DTEND:20270307T203000
+SUMMARY:Bradford Bulldogs vs Deeside Dragons 2 (League)
+DESCRIPTION:Date: Sun 07 Mar 27\nFace Off: 17:30:00\nHome: Bradford Bulldogs\nAway: Deeside Dragons 2\nCompetition: League
+END:VEVENT
+BEGIN:VEVENT
+UID:fixture-25@bradfordbulldogs
+DTSTART:20270314T173000
+DTEND:20270314T203000
+SUMMARY:Bradford Bulldogs vs Coventry Blaze (League)
+DESCRIPTION:Date: Sun 14 Mar 27\nFace Off: 17:30:00\nHome: Bradford Bulldogs\nAway: Coventry Blaze \nCompetition: League
+END:VEVENT
+BEGIN:VEVENT
+UID:fixture-26@bradfordbulldogs
+DTSTART:20270321T181500
+DTEND:20270321T211500
+SUMMARY:Bradford Bulldogs @ Coventry Blaze (Challenge Cup)
+DESCRIPTION:Date: Sun 21 Mar 27\nFace Off: 18:15:00\nHome: Coventry Blaze\nAway: Bradford Bulldogs\nCompetition: Challenge Cup
+END:VEVENT
+END:VCALENDAR
