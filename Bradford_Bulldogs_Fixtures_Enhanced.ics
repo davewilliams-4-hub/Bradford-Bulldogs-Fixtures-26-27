@@ -152,8 +152,8 @@ BEGIN:VEVENT
 UID:fixture-21@bradfordbulldogs
 DTSTART:20270207T173000
 DTEND:20270207T203000
-SUMMARY:Bradford Bulldogs @ Billingham Buccaneers (League)
-DESCRIPTION:Date: Sun 7 Feb 27\nFace Off: 17:30:00\nHome: Billingham Buccaneers\nAway: Bradford Bulldogs\nCompetition: League
+SUMMARY:Bradford Bulldogs vs Billingham Buccaneers (League)
+DESCRIPTION:Date: Sun 7 Feb 27\nFace Off: 17:30:00\nHome: Bradford Bulldogs\nAway: Billingham Bucc\nCompetition: League
 END:VEVENT
 BEGIN:VEVENT
 UID:fixture-22@bradfordbulldogs
